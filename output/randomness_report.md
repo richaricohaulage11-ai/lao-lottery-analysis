@@ -1,26 +1,26 @@
 # Randomness Test Report
 
-Draws analyzed: 929
-Date range: 2017-10-04 to 2026-11-30
+Draws analyzed: 931
+Date range: 2017-10-04 to 2026-12-07
 
 Reminder: every prize category below (5/4/3/2 ตัว) is a trailing slice of the SAME 4-digit draw (four_digit), not a separate random draw. See data_loader.py for exactly which digits map to which category.
 
 ## Part 1: Marginal chi-square, per digit position of four_digit
-- four_digit position 0 (marginal): chi2=13.551, p=0.1392, n=929, categories=10 -> consistent with uniform (fails to reject randomness)
-- four_digit position 1 (marginal): chi2=2.636, p=0.9770, n=929, categories=10 -> consistent with uniform (fails to reject randomness)
-- four_digit position 2 (marginal): chi2=5.177, p=0.8187, n=929, categories=10 -> consistent with uniform (fails to reject randomness)
-- four_digit position 3 (marginal): chi2=10.107, p=0.3419, n=929, categories=10 -> consistent with uniform (fails to reject randomness)
+- four_digit position 0 (marginal): chi2=13.329, p=0.1483, n=931, categories=10 -> consistent with uniform (fails to reject randomness)
+- four_digit position 1 (marginal): chi2=2.287, p=0.9861, n=931, categories=10 -> consistent with uniform (fails to reject randomness)
+- four_digit position 2 (marginal): chi2=5.230, p=0.8138, n=931, categories=10 -> consistent with uniform (fails to reject randomness)
+- four_digit position 3 (marginal): chi2=9.870, p=0.3611, n=931, categories=10 -> consistent with uniform (fails to reject randomness)
 
 ## Part 2: Joint/interaction chi-square on the derived prize categories
-- two_digit (2 digits, joint/interaction test): chi2=99.956, p=0.4542, n=929, categories=100 -> consistent with uniform (fails to reject randomness)
-- three_digit (3 digits, joint/interaction test): chi2=1018.255, p=0.3289, n=929, categories=1000 -> consistent with uniform (fails to reject randomness) [LOW SAMPLE WARNING: expected count per category < 5]
-- four_digit (4 digits, joint/interaction test): chi2=10104.369, p=0.2275, n=929, categories=10000 -> consistent with uniform (fails to reject randomness) [LOW SAMPLE WARNING: expected count per category < 5]
+- two_digit (2 digits, joint/interaction test): chi2=99.397, p=0.4699, n=931, categories=100 -> consistent with uniform (fails to reject randomness)
+- three_digit (3 digits, joint/interaction test): chi2=1022.813, p=0.2934, n=931, categories=1000 -> consistent with uniform (fails to reject randomness) [LOW SAMPLE WARNING: expected count per category < 5]
+- four_digit (4 digits, joint/interaction test): chi2=10100.149, p=0.2365, n=931, categories=10000 -> consistent with uniform (fails to reject randomness) [LOW SAMPLE WARNING: expected count per category < 5]
 
 ## Runs tests
-- two_digit odd/even: z=-0.557, p=0.5774 (consistent with random ordering)
-- two_digit above/below-median: z=-0.027, p=0.9786 (consistent with random ordering)
-- three_digit odd/even: z=-0.557, p=0.5774 (consistent with random ordering)
-- three_digit above/below-median: z=-0.821, p=0.4119 (consistent with random ordering)
+- two_digit odd/even: z=-0.491, p=0.6234 (consistent with random ordering)
+- two_digit above/below-median: z=-0.029, p=0.9772 (consistent with random ordering)
+- three_digit odd/even: z=-0.491, p=0.6234 (consistent with random ordering)
+- three_digit above/below-median: z=-0.754, p=0.4507 (consistent with random ordering)
 
 ## Autocorrelation (lags 1-10)
 - two_digit: 0/10 lags outside the ~95% band (±0.064); ~0-1 expected by chance alone.

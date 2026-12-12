@@ -3,14 +3,14 @@
 Every strategy is walk-forward (no lookahead) and compared to the theoretical fair-game expectation and to a random-baseline control. A strategy only has a demonstrated edge if its 95% confidence interval excludes the fair-game expected hit rate.
 
 ## Target: two_digit
-- [random_baseline on two_digit] draws=902, k=5, hits=37/902 (4.10%), expected under fairness=5.00%, 95% CI=(2.90%, 5.61%), ROI=-26.2% -> NOT statistically distinguishable from the random baseline (consistent with no real edge)
+- [random_baseline on two_digit] draws=902, k=5, hits=50/902 (5.54%), expected under fairness=5.00%, 95% CI=(4.14%, 7.24%), ROI=-0.2% -> NOT statistically distinguishable from the random baseline (consistent with no real edge)
 - [hot_numbers on two_digit] draws=902, k=5, hits=44/902 (4.88%), expected under fairness=5.00%, 95% CI=(3.57%, 6.49%), ROI=-12.2% -> NOT statistically distinguishable from the random baseline (consistent with no real edge)
 - [cold_numbers on two_digit] draws=902, k=5, hits=50/902 (5.54%), expected under fairness=5.00%, 95% CI=(4.14%, 7.24%), ROI=-0.2% -> NOT statistically distinguishable from the random baseline (consistent with no real edge)
 - [last_draw_repeat on two_digit] draws=902, k=5, hits=45/902 (4.99%), expected under fairness=5.00%, 95% CI=(3.66%, 6.62%), ROI=-10.2% -> NOT statistically distinguishable from the random baseline (consistent with no real edge)
 - [golden_ratio_sequence on two_digit] draws=902, k=5, hits=50/902 (5.54%), expected under fairness=5.00%, 95% CI=(4.14%, 7.24%), ROI=-0.2% -> NOT statistically distinguishable from the random baseline (consistent with no real edge)
 
 ## Target: three_digit
-- [random_baseline on three_digit] draws=902, k=5, hits=5/902 (0.55%), expected under fairness=0.50%, 95% CI=(0.18%, 1.29%), ROI=-90.0% -> NOT statistically distinguishable from the random baseline (consistent with no real edge)
+- [random_baseline on three_digit] draws=902, k=5, hits=6/902 (0.67%), expected under fairness=0.50%, 95% CI=(0.24%, 1.44%), ROI=-88.0% -> NOT statistically distinguishable from the random baseline (consistent with no real edge)
 - [hot_numbers on three_digit] draws=902, k=5, hits=4/902 (0.44%), expected under fairness=0.50%, 95% CI=(0.12%, 1.13%), ROI=-92.0% -> NOT statistically distinguishable from the random baseline (consistent with no real edge)
 - [cold_numbers on three_digit] draws=902, k=5, hits=3/902 (0.33%), expected under fairness=0.50%, 95% CI=(0.07%, 0.97%), ROI=-94.0% -> NOT statistically distinguishable from the random baseline (consistent with no real edge)
 - [last_draw_repeat on three_digit] draws=902, k=5, hits=6/902 (0.67%), expected under fairness=0.50%, 95% CI=(0.24%, 1.44%), ROI=-88.0% -> NOT statistically distinguishable from the random baseline (consistent with no real edge)
